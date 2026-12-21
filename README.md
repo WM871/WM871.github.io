@@ -1,6 +1,6 @@
 # Jason — Academic Portfolio
 
-A lightweight, static academic portfolio for Jason, an AI undergraduate at Great Bay University. The site presents research interests, selected course and collaborative projects, technical skills, and a public GitHub profile without requiring a framework, build tool, backend, or third-party service.
+A lightweight, static academic portfolio for Jason, an AI undergraduate at Great Bay University. The site presents research interests, selected course, collaborative, and personal projects, technical skills, and public project links without requiring a framework, build tool, backend, or third-party service.
 
 ## Project structure
 
@@ -24,6 +24,11 @@ Then open [http://localhost:8000/](http://localhost:8000/) in a browser. Stop th
 3. Select **Deploy from a branch**, choose the deployment branch, select `/ (root)`, and save.
 4. Visit [https://wm871.github.io/](https://wm871.github.io/) after GitHub Pages finishes publishing.
 5. Check the deployed page on desktop and mobile after each substantial change.
+
+## Selected project links
+
+- **TypeFlow — English Typing Practice Lab** (personal project): [Source Code](https://github.com/WM871/typing-practice-lab) · [Live Demo](https://wm871.github.io/typing-practice-lab/). The project includes real-time WPM and Accuracy, three practice difficulties, character-level feedback, an on-screen keyboard, mobile input, and locally stored score history with best WPM.
+- **Ragdoll Tactics Squad** (collaborative project): [Source Code](https://github.com/berhbro/ragdoll-tactics-squad) · [Live Demo](https://berhbro.github.io/ragdoll-tactics-squad/) · [Personal Contribution, PR #5](https://github.com/berhbro/ragdoll-tactics-squad/pull/5). PR #5 is evidence of a gameplay and controls documentation contribution only; it is not presented as evidence of UI or audio implementation.
 
 ## Maintenance
 
